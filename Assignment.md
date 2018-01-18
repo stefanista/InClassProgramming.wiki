@@ -1,7 +1,9 @@
 Welcome to the demodemo wiki!
 
 Name: Stephanie Retzke
+
 Partner: Venkata Akhila Krishna Atluri 
+email: atluri.akhila9@gmail.com
 
 
 Proof of GitHub
