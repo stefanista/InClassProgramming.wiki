@@ -16,7 +16,7 @@ Lab ID: 5-1
 
 email: vagq2@mail.umkc.edu
 
-Link to wiki [https://github.com/akhilaatluri16/ASE-/wiki/ICP-1-EXERCISE](here)
+Link to wiki [here](https://github.com/akhilaatluri16/ASE-/wiki/ICP-1-EXERCISE)
 
 
 Proof of GitHub
