@@ -6,6 +6,8 @@ Lab ID: 5-1
 
 email: smrhfb@mail.umkc.edu
 
+Code link [here](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Weather.html)
+
 ## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Partner: Venkata Akhila Krishna Atluri 
