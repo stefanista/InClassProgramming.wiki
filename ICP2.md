@@ -20,21 +20,49 @@ email: vagq2@mail.umkc.edu
 
 Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
 
+# Weather Report Application
+
+### Objective:
+
+Create a simple single page app that uses an api to display the current weather of a city.
+
+### Features:
+
+The application has easy to see input fields for the city and state code. The weather and temperature are clearly displayed for the user.
+
 # JSFiddle
 
-At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/) to learn how to use the api. I got the app to work with JSFiddle. 
+At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/) to learn how to use the api. 
+
+I added the text fields for input to the HTML section of the JSFiddle. Then I changed the model and id for "state" and "city" respectfully.
+
+`State<input type="text"  ng-model="state" id="state"/>`
+ 
+`City<input type="text"  ng-model="city" id="city" />`
+
+Then in the AngularJS I added a way to get the state and city entered by the user, and assign them to their own variables.
+
+`var state = document.getElementById('state').value;` 
+
+`var city = document.getElementById('city').value;`
+
+Then lastly I edited the url for the api so that instead of having "MO" and "Kansas City" hard codded for the parameters. I put my state and city variables so that the url will change depending on what the user enters.
+
+`$http.get('https://api.wunderground.com/api/36b799dc821d5836/conditions/q/'+state+'/'+city+'.json'`
+
+After that the app worked.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/JSFiddle.png)
 
 # Webstorm
 
-But I needed the app to work as a single page. I separated the page so that the HTML code was seperate
+But I needed the app to work as a single page. I separated the page so that the HTML code was on its own by using the <html></html> notations. Now I had a large block of html code.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/HTMLBlock.png)
 
-If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the HTML code.
+If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the rest of the HTML code. It has specifications to create the grey box and stylize the text that will be appearing in the grey box.
 
-Then the AngularJS was separated by using <script> </script>. There was a reference to the api within the HTML block but the main AngularJS is in the image below.
+There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script>.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/AngularJSBlock.png)
 
