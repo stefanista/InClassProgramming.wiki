@@ -62,9 +62,23 @@ But I needed the app to work as a single page. I separated the page so that the 
 
 If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the rest of the HTML code. It has specifications to create the grey box and stylize the text that will be appearing in the grey box.
 
-There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script>.
+There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script> to create an AngularJS block of code.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/AngularJSBlock.png)
+
+But simply copying and pasting what I had done in JSFiddle wasn't enough. I needed to make a few slight modifications to get it to work on Webstorm. I added this code so that the weather would be printed to the screen.
+
+`div class="weatherModule">`
+
+        `<p class="currentConditions" >`
+
+            `{{ currentweather.html }}`
+
+        `</p>`
+
+    `</div>` 
+
+I deleted the unnecessary icon code and I changed the degree symbol to the word "Degrees" instead. These were my last changes.
 
 When I run the app in Internet Explorer, this is the first screen you see.
 
