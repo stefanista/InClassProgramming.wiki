@@ -68,15 +68,15 @@ There is a reference to the api within the HTML block in a <scrip></script> tag.
 
 But simply copying and pasting what I had done in JSFiddle wasn't enough. I needed to make a few slight modifications to get it to work on Webstorm. I added this code so that the weather would be printed to the screen.
 
-`div class="weatherModule">`
+`<div class="weatherModule">`
 
-        `<p class="currentConditions" >`
+        <p class="currentConditions" >
 
-            `{{ currentweather.html }}`
+            {{ currentweather.html }}
 
-        `</p>`
+        </p>
 
-    `</div>` 
+    </div>` 
 
 I deleted the unnecessary icon code and I changed the degree symbol to the word "Degrees" instead. These were my last changes.
 
