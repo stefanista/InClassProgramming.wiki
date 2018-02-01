@@ -89,39 +89,47 @@ Then I ran the code and it worked.
 
 
 
-# Webstorm
+## Watson text-to-speech api
 
-But I needed the app to work as a single page. I separated the page so that the HTML code was on its own by using the <html></html> notations. Now I had a large block of html code.
+The first step I took was registering for watson api credentials.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/HTMLBlock.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/gotWatson.png)
 
-If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the rest of the HTML code. It has specifications to create the grey box and stylize the text that will be appearing in the grey box.
+I then decided to test my credentials to make sure they were working. I used the link below.
 
-There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script> to create an AngularJS block of code.
+https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7fe01a17-d7c8-4358-964d-7b13d57a5001&password= jLDbPj5bTqKg &text=“hello”
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/AngularJSBlock.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/testedInBrowser.png)
 
-But simply copying and pasting what I had done in JSFiddle wasn't enough. I needed to make a few slight modifications to get it to work on Webstorm. I added this code so that the weather would be printed to the screen.
+Then I decided to integrate the api into my AngularJS code in the home.js file. For some reason trying to access it caused an authentication error because it said my localHost was not allowed. To work around this I had the url created for the api placed as a key value pair upon failure.
 
-`<div class="weatherModule">`
+`$scope.getWatson = function () {
+        $scope.urllist = new Array();
+        var handler = $http.put( 'https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=b234d9a3-d86a-4476-9c56-07173e317489&password=0pmyS3pDPqUv&text='+ $scope.recipe+'' );
+        handler.success( function (data1) {
+           /* console.log( data1 );
+            $scope.urllist[0]= {
 
-        <p class="currentConditions" >
+                "watson": 'https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=b234d9a3-d86a-4476-9c56-07173e317489&password=0pmyS3pDPqUv&text='+ $scope.recipe+''
+            };*/
+        } )
+        handler.error(function (data) {
+            alert("There was some error processing your request. Please try after some time.");
+            $scope.urllist[0]= {
 
-            {{ currentweather.html }}
+                "watson": 'https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=b234d9a3-d86a-4476-9c56-07173e317489&password=0pmyS3pDPqUv&text='+ $scope.recipe+''
+            };
+        });
+    };`
 
-        </p>
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/watsonCode.png)
 
-    </div>` 
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/watsonHtml.png)
 
-I deleted the unnecessary icon code and I changed the degree symbol to the word "Degrees" instead. These were my last changes.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/audioLinkAppears.png)
 
-When I run the app in Internet Explorer, this is the first screen you see.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/audioTab.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/InitialScreen.png)
-
-While writing the code I used the Console as a way to check to see if I was using the api correctly because I was having difficulty getting the temperature to show. Once I figured out what my mistake had been the app worked. After typing the State Code and City the Current Weather is shown in the grey box. 
-
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/FinalScreen.png)
 
 
 
