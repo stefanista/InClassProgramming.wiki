@@ -107,11 +107,11 @@ Then I decided to integrate the api into my AngularJS code in the home.js file. 
         $scope.urllist = new Array();
         var handler = $http.put( 'https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=b234d9a3-d86a-4476-9c56-07173e317489&password=0pmyS3pDPqUv&text='+ $scope.recipe+'' );
         handler.success( function (data1) {
-           /* console.log( data1 );
+            
             $scope.urllist[0]= {
 
                 "watson": 'https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=b234d9a3-d86a-4476-9c56-07173e317489&password=0pmyS3pDPqUv&text='+ $scope.recipe+''
-            };*/
+            };
         } )
         handler.error(function (data) {
             alert("There was some error processing your request. Please try after some time.");
