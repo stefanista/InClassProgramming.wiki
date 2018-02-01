@@ -30,7 +30,7 @@ Create an application that displays the calories, total weight, and gives audio 
 
 The application has a text field for entering text. The text appears in a box labeled Nutrition Information and it is easy to read. The calories and total weight of the food item are displayed. The pronunciation audio for the food item is displayed as an "Audio" link. Clicking the link opens a new tab and plays the audio.  
 
-# Edamam Nutrition Api
+## Edamam Nutrition Api
 
 I created an account and registered for edamam api credentials.
 
