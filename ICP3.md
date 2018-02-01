@@ -46,6 +46,39 @@ Once I understood it, I began working on the page. I took the source code 3 give
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/editSourceCode.png)
 
+I began renaming elements in the HTML so that it would make more sense since the application is not for recipes.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/editSourceCode2.png)
+
+I had hardcoded the input as a large apple and then I tested the api and html to see if I would get a result. 
+
+https://api.edamam.com/api/nutrition-data?app_id=b80b3342&app_key=84d36ea17c2bdb172a2c3027a0b5705b&ingr=1%20large%20apple
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/apiCode.png)
+
+I opened the inspect tool and looked at the console. My object had returned and the calories and TotalWeight matched the values displayed in the box.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/nutritionReturned.png)
+
+I deleted the Facebook related code in home.js and changed the link to allow for variables.
+
+`$http.get( 'https://api.edamam.com/api/nutrition-data?app_id=b80b3342&app_key=84d36ea17c2bdb172a2c3027a0b5705b&ingr='+ $scope.recipe +'' ).success( function (data1) {
+            console.log( data1 );
+                $scope.recipelist[0]= {
+
+                    "calories": data1.calories,
+                    "weight": data1.totalWeight
+                };
+
+
+        } )`
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/facebookDeleted.png)
+
+
+
+
+
 
 
 
