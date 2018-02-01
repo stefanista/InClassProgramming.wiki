@@ -60,7 +60,7 @@ I opened the inspect tool and looked at the console. My object had returned and 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/nutritionReturned.png)
 
-I deleted the Facebook related code in home.js and changed the link to allow for variables.
+I deleted the Facebook related code in home.js and changed the link to allow for variables. That way I had working AngularJS code for the api.
 
 `$http.get( 'https://api.edamam.com/api/nutrition-data?app_id=b80b3342&app_key=84d36ea17c2bdb172a2c3027a0b5705b&ingr='+ $scope.recipe +'' ).success( function (data1) {
             console.log( data1 );
@@ -75,10 +75,17 @@ I deleted the Facebook related code in home.js and changed the link to allow for
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/facebookDeleted.png)
 
+In the home.html file I used the "calories" and "weight" keys on the object to get the calories and weight to display. They are in header tags <h4></h4> because I preferred the larger font.
 
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/htmlNutritionCode.png)
 
+As I looked through the services.js file I realized I did not need any of that code for this application so I deleted the file.
 
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/deletedServices.png)
 
+Then I ran the code and it worked.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/nutritionApiWorks.png)
 
 
 
