@@ -138,7 +138,11 @@ Clicking the link opens a new tab and the audio plays automatically.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/audioTab.png)
 
+# Resources
 
+[Edmam Api](https://developer.edamam.com/edamam-recipe-api)
 
+[Watson Api](https://console.bluemix.net/registration/?target=%2Fcatalog%2Fservices%2Fapi-connect%3Fcm_mmc%3DEarned-_-IBM%2BCloud_API%2BEconomy-_-WW_WW-_-API%2BConnect%2BPDP%2BPricing%2BTab_ov49843%26cm_mmca1%3D000000WT%26cm_mmca2%3D10002833%26cm_mc_uid%3D06581119368715047921334%26cm_mc_sid_50200000%3D1504792133%26cm_mc_sid_52640000%3D1504792164)
 
+[Source Code 3](https://github.com/stefanista/InClassProgramming/tree/master/ICP3/Documentation/CS5551-Tutorial-III)
  
