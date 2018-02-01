@@ -1,1 +1,88 @@
-ICP3
+Name: Stephanie Retzke
+
+Class ID: 31
+
+Lab ID: 5-1
+
+email: smrhfb@mail.umkc.edu
+
+Code link [here](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Weather.html)
+
+## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Partner: Venkata Akhila Krishna Atluri 
+
+Class ID: 1
+
+Lab ID: 5-1
+
+email: vagq2@mail.umkc.edu
+
+Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
+
+# Nutrition Application
+
+### Objective:
+
+Create an application that displays the calories, total weight, and gives audio for a food item entered by a user.
+
+### Features:
+
+The application has a text field for entering text. The text appears in a box labeled Nutrition Information and it is easy to read. The calories and total weight of the food item are displayed. The pronunciation audio for the food item is displayed as an "Audio" link. Clicking the link opens a new tab and plays the audio.  
+
+# Edamam Nutrition Api
+
+I created an account and registered for edamam api credentials.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/edamamCredentials.png)
+
+Then I began testing it in the browser, I wanted to understand what worked and didn't work when entering text. I found out that typing out the number one or using the numeral works.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/edamamJSON1.png)
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/edamamJSON2.png)
+
+Once I understood it, I began working on the page. I took the source code 3 given and began editing it. I took out a lot of the extra stuff I didn't need like the other buttons, the social media links, the email related code, and the venue box where venue information appears.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/editSourceCode.png)
+
+
+
+
+# Webstorm
+
+But I needed the app to work as a single page. I separated the page so that the HTML code was on its own by using the <html></html> notations. Now I had a large block of html code.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/HTMLBlock.png)
+
+If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the rest of the HTML code. It has specifications to create the grey box and stylize the text that will be appearing in the grey box.
+
+There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script> to create an AngularJS block of code.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/AngularJSBlock.png)
+
+But simply copying and pasting what I had done in JSFiddle wasn't enough. I needed to make a few slight modifications to get it to work on Webstorm. I added this code so that the weather would be printed to the screen.
+
+`<div class="weatherModule">`
+
+        <p class="currentConditions" >
+
+            {{ currentweather.html }}
+
+        </p>
+
+    </div>` 
+
+I deleted the unnecessary icon code and I changed the degree symbol to the word "Degrees" instead. These were my last changes.
+
+When I run the app in Internet Explorer, this is the first screen you see.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/InitialScreen.png)
+
+While writing the code I used the Console as a way to check to see if I was using the api correctly because I was having difficulty getting the temperature to show. Once I figured out what my mistake had been the app worked. After typing the State Code and City the Current Weather is shown in the grey box. 
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/FinalScreen.png)
+
+
+
+ 
