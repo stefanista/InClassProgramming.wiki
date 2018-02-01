@@ -124,9 +124,17 @@ Then I decided to integrate the api into my AngularJS code in the home.js file. 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/watsonCode.png)
 
+Then in the home.html file I added the html for the Audio link to appear below the Calories and Weight. The _blank means the audio link will open in a new tab rather than the current tab.
+
+`<a  href="{{r.watson}}" target="_blank">AUDIO</a>`
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/watsonHtml.png)
 
+Then I tested the application. The edamam api still gives the calories and weight for the food item entered and now the watson api gives a link to the audio.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/audioLinkAppears.png)
+
+Clicking the link opens a new tab and the audio plays automatically.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/audioTab.png)
 
