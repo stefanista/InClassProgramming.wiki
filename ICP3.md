@@ -75,7 +75,7 @@ I deleted the Facebook related code in home.js and changed the link to allow for
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/facebookDeleted.png)
 
-In the home.html file I used the "calories" and "weight" keys on the object to get the calories and weight to display. They are in header tags <h4></h4> because I preferred the larger font.
+In the home.html file I used the "calories" and "weight" keys on the object to get the calories and weight to display. They are in header tags < h4></ h4> because I preferred the larger font.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/htmlNutritionCode.png)
 
