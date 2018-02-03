@@ -6,7 +6,7 @@ Lab ID: 5-1
 
 email: smrhfb@mail.umkc.edu
 
-Code link [here](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Weather.html)
+Code folder link [here](https://github.com/stefanista/InClassProgramming/tree/master/ICP3)
 
 ## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -18,7 +18,7 @@ Lab ID: 5-1
 
 email: vagq2@mail.umkc.edu
 
-Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
+Link to wiki [here](https://github.com/akhilaatluri16/icp3/wiki)
 
 # Nutrition Application
 
@@ -60,7 +60,7 @@ I opened the inspect tool and looked at the console. My object had returned and 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/nutritionReturned.png)
 
-I deleted the Facebook related code in home.js and changed the link to allow for variables. That way I had working AngularJS code for the api.
+I deleted the Facebook related code in home.js and changed the link to allow for variables. That way I had working AngularJS code for the api. I access the calories and totalWeight keys within the json object data1 and assign them to my own "calories" and "weight" keys.
 
 `$http.get( 'https://api.edamam.com/api/nutrition-data?app_id=b80b3342&app_key=84d36ea17c2bdb172a2c3027a0b5705b&ingr='+ $scope.recipe +'' ).success( function (data1) {
             console.log( data1 );
@@ -101,7 +101,7 @@ https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7fe0
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP3/Documentation/testedInBrowser.png)
 
-Then I decided to integrate the api into my AngularJS code in the home.js file. For some reason trying to access it caused an authentication error because it said my localHost was not allowed. To work around this I had the url created for the api placed as a key value pair upon failure.
+Then I decided to integrate the api into my AngularJS code in the home.js file. For some reason trying to access it caused an authentication error because it said my localHost was not allowed. To work around this I had the url created for the api placed as a key value pair upon success and failure.
 
 `$scope.getWatson = function () {
         $scope.urllist = new Array();
