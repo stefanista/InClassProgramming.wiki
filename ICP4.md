@@ -45,60 +45,56 @@ The app has a login screen for a user to login into to use the app. The translat
 ### Steps:
 
 At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/) to learn how to use the api. 
-
-I added the text fields for input to the HTML section of the JSFiddle. Then I changed the model and id for "state" and "city" respectfully.
-
-`State<input type="text"  ng-model="state" id="state"/>`
  
 `City<input type="text"  ng-model="city" id="city" />`
 
-Then in the AngularJS I added a way to get the state and city entered by the user, and assign them to their own variables.
-
-`var state = document.getElementById('state').value;` 
-
-`var city = document.getElementById('city').value;`
-
-Then lastly I edited the url for the api so that instead of having "MO" and "Kansas City" hard codded for the parameters. I put my state and city variables so that the url will change depending on what the user enters.
-
-`$http.get('https://api.wunderground.com/api/36b799dc821d5836/conditions/q/'+state+'/'+city+'.json'`
 
 After that the app worked.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/JSFiddle.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
 
-# Webstorm
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/addedSpinnersGUI.png)
 
-But I needed the app to work as a single page. I separated the page so that the HTML code was on its own by using the <html></html> notations. Now I had a large block of html code.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerWorks.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/HTMLBlock.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
 
-If you look at the code above you will see a <style> </style> section. This is how I separated the CSS from the rest of the HTML code. It has specifications to create the grey box and stylize the text that will be appearing in the grey box.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner1Code.png)
 
-There is a reference to the api within the HTML block in a <scrip></script> tag. The main AngularJS is in the image below. It too is within <script></script> to create an AngularJS block of code.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/AngularJSBlock.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner2Code.png)
 
-But simply copying and pasting what I had done in JSFiddle wasn't enough. I needed to make a few slight modifications to get it to work on Webstorm. I added this code so that the weather would be printed to the screen.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArrayWorks.png)
 
-`<div class="weatherModule">`
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/list.png)
 
-        <p class="currentConditions" >
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerSelection.png)
 
-            {{ currentweather.html }}
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/fakeGetCode.png)
 
-        </p>
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugSource.png)
 
-    </div>` 
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugTarget.png)
 
-I deleted the unnecessary icon code and I changed the degree symbol to the word "Degrees" instead. These were my last changes.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
-When I run the app in Internet Explorer, this is the first screen you see.
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugWorks.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/InitialScreen.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
-While writing the code I used the Console as a way to check to see if I was using the api correctly because I was having difficulty getting the temperature to show. Once I figured out what my mistake had been the app worked. After typing the State Code and City the Current Weather is shown in the grey box. 
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP2/Documentation/FinalScreen.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/newUsernamePassword.png)
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/login.png)
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/translateActivity.png)
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/selectLanguage.png)
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/translate1.png)
+
+
 
 
 
