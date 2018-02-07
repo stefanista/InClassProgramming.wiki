@@ -32,17 +32,17 @@ email:
 
 Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
 
-# Weather Report Application
+# Translation Application
 
 ### Objective:
 
-Create a simple single page app that uses an api to display the current weather of a city.
+Create an android app that can translate user input and display the translation.
 
 ### Features:
 
-The application has easy to see input fields for the city and state code. The weather and temperature are clearly displayed for the user.
+The app has a login screen for a user to login into to use the app. The translate page has two spinners with many options that the user can choose from. The first is to select their source language and the second is to select the language they want their text to be translated into. The text field is where they can enter their text to be translated and there is a convert button for them to submit their text. A log out button is located in the corner, a user can use it to log out of the app.
 
-# JSFiddle
+### Steps:
 
 At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/) to learn how to use the api. 
 
