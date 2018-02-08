@@ -89,7 +89,7 @@ And selecting the language causes the language to appear on the screen.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerSelection.png)
 
-
+I created a getCode function and a temporary getCode2 function to test whether or not I was receiving the input selected by the spinner. And I let the value returned by these functions be "en" for english and "es" for spanish because I also wanted to see if my link to the api was working correctly. 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/fakeGetCode.png)
 
