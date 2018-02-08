@@ -49,15 +49,23 @@ At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhusha
 `City<input type="text"  ng-model="city" id="city" />`
 
 
-After that the app worked.
+I downloaded source code 3 from the google spreadsheet. When I opened the app I noticed that the GUI didn't load. The app used old methods for creating the interface so the GUI was having difficulty rendering.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
 
+So I left the design view and went to the text view. Then I added the spinner code for my two spinners. These will display the language options.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/addedSpinnersGUI.png)
+
+Then I ran the code to double check that my spinners were in the correct place. Because I put them in a linear layout and before the editText code. They appear above the editText field in the interface.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerWorks.png)
 
+Then I went to the spinner documentation on the android studio website. Here I learned that I can create a string array in the string file and then I can use that array as the input for the spinners.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
+
+
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner1Code.png)
 
