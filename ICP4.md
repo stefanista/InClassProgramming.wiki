@@ -65,11 +65,15 @@ Then I went to the spinner documentation on the android studio website. Here I l
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
 
-
+Then I took that spinner code and pasted it into my translate class file. I needed to fix some stuff because of the red text. I needed to import Spinner and ArrayAdapter, and create the string array.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner1Code.png)
 
+I went to the strings.xml file and created a string array of all of the languages. I named it language_array and each language was an item. 
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+
+
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner2Code.png)
 
