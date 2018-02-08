@@ -77,11 +77,19 @@ I went to the strings.xml file and created a string array of all of the language
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner2Code.png)
 
+Then I ran the program and the spinners were no longer empty and had the languages.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArrayWorks.png)
+
+Clicking on the triangle allows the user to see all of the language options available for selection.                                                                    
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/list.png)
 
+And selecting the language causes the language to appear on the screen.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerSelection.png)
+
+
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/fakeGetCode.png)
 
