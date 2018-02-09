@@ -91,18 +91,25 @@ And selecting the language causes the language to appear on the screen.
 
 I created a getCode function and a temporary getCode2 function to test whether or not I was receiving the input selected by the spinner. And I let the value returned by these functions be "en" for english and "es" for spanish because I also wanted to see if my link to the api was working correctly. 
 
+I used the `.getSelectedItem()` method and the `.toString()` method to get the language as a string assigned to my source and target variables. Then I passed these values into my getCode functions. 
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/fakeGetCode.png)
+
+For debugging purposes I placed a breakpoint in each getCode function. I could see that the value for lang in getCode was "Azerbaijan" which matched the first spinner. 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugSource.png)
 
+I allowed the program to continue until it hit the second breakpoint. I could see that the value for lang in getCode2 was "English" which matched the second spinner. This means that the items are correctly being accessed and passed into the functions.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugTarget.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+And if you remember, the return values for each of the functions were hard coded as english and spanish. Those values are correctly returned as the values for the variables used in the api call. The word "hello" has been translated to "hola".
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugWorks.png)
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/newUsernamePassword.png)
 
