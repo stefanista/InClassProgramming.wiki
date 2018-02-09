@@ -111,13 +111,25 @@ I decided to create a gigantic case statement in the getCode function. The langu
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
+That assigned language code is bla bla bla api stuff, got lang translation
+
+I changed the values in the if statement to check to see if the input entered in the username text field is "Stephanie" and if the input entered in the password text field matches "Retzke".
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/newUsernamePassword.png)
+
+When running the code this is the first screen the user is presented. I have entered the username and password.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/login.png)
 
+After signing in the user is presented with this screen.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/translateActivity.png)
 
+The user may select languages from the spinner options presented.
+
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/selectLanguage.png)
+
+Then enter the word to be translated and click the convert button to see the translate below in blue text.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/translate1.png)
 
