@@ -107,7 +107,7 @@ And if you remember, the return values for each of the functions were hard coded
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/debugWorks.png)
 
-
+I decided to create a gigantic case statement in the getCode function. The language is passed as a parameter, the case statement compares it to each language case. When the correct language is found, the correct code is assigned to the variable code and the program breaks out of the case statement. Then the string assigned to code is returned.  
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
