@@ -44,11 +44,6 @@ The app has a login screen for a user to login into to use the app. The translat
 
 ### Steps:
 
-At first I used the JSFiddle Example [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/) to learn how to use the api. 
- 
-`City<input type="text"  ng-model="city" id="city" />`
-
-
 I downloaded source code 3 from the google spreadsheet. When I opened the app I noticed that the GUI didn't load. The app used old methods for creating the interface so the GUI was having difficulty rendering.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
@@ -133,7 +128,15 @@ Then enter the word to be translated and click the convert button to see the tra
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/translate1.png)
 
+### Resources:
 
+Source Code 3 [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/)
+
+Android Spinner Documentation [here](https://developer.android.com/guide/topics/ui/controls/spinner.html)
+
+How to get Spinner selected Items is [here](https://stackoverflow.com/questions/10331854/how-to-get-spinner-selected-item-value-to-string)
+
+How to create a case statement [here](http://www.downloadinformer.com/how-to-use-switch-statement-in-androidjava/)
 
 
 
