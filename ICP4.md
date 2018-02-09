@@ -44,7 +44,7 @@ The app has a login screen for a user to login into to use the app. The translat
 
 ### Steps:
 
-I downloaded source code 3 from the google spreadsheet. When I opened the app I noticed that the GUI didn't load. The app used old methods for creating the interface so the GUI was having difficulty rendering.
+I downloaded source code 4 from the google spreadsheet. When I opened the app I noticed that the GUI didn't load. The app used old methods for creating the interface so the GUI was having difficulty rendering.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
 
@@ -68,7 +68,7 @@ I went to the strings.xml file and created a string array of all of the language
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
-
+Explain spinner code with examples!!!!!!!!!!!!!!!!!!!!!!!
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner2Code.png)
 
