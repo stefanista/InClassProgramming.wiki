@@ -130,7 +130,7 @@ Then enter the word to be translated and click the convert button to see the tra
 
 ### Resources:
 
-Source Code 3 [here](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/)
+Source Code 4 [here](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/CS5551-Tutorial-IV.zip)
 
 Android Spinner Documentation [here](https://developer.android.com/guide/topics/ui/controls/spinner.html)
 
