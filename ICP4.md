@@ -14,11 +14,7 @@ Partner: Yuxi Mao
 
 Class ID: 19
 
-Lab ID: 5-1
-
-email: 
-
-Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
+Lab ID: 5-2
 
 ## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -26,11 +22,8 @@ Partner: Darrin Yuhn
 
 Class ID: 48
 
-Lab ID: 5-1
+Lab ID: 5-2
 
-email: 
-
-Link to wiki [here](https://github.com/akhilaatluri16/icp2/wiki/ICP2-Assignment)
 
 # Translation Application
 
