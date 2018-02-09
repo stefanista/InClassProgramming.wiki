@@ -61,7 +61,21 @@ I went to the strings.xml file and created a string array of all of the language
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
-Explain spinner code with examples!!!!!!!!!!!!!!!!!!!!!!!
+I created the first spinner for the source language. Then using ArrayAdapter, the string array was adapted to the spinner item layout.
+
+`Spinner spinner = (Spinner) findViewById(R.id.spinner);
+        // Create an ArrayAdapter using the string array and a default spinner layout
+        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this,
+                R.array.language_array, android.R.layout.simple_spinner_item);`
+
+When the spinner drop down is clicked, the layout for that list needs to be set for the new adapter that was just created. Now the spinner needs the adapter to be set for it or the languages won't appear. It is set using the setAdapter method.
+
+` // Specify the layout to use when the list of choices appears
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        // Apply the adapter to the spinner
+        spinner.setAdapter(adapter);`
+
+This is repeated for the second spinner with slightly different variable names used instead.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner2Code.png)
 
@@ -99,7 +113,10 @@ I decided to create a gigantic case statement in the getCode function. The langu
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/caseStatement.png)
 
-That assigned language code is bla bla bla api stuff, got lang translation
+`String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?" +`
+                `"key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +`
+                `"c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +`
+                `"lang="+src+"-"+trgt+"&[format=plain]&[options=1]&[callback=set]";//The API service URL`
 
 I changed the values in the if statement to check to see if the input entered in the username text field is "Stephanie" and if the input entered in the password text field matches "Retzke".
 
