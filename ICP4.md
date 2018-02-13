@@ -2,7 +2,7 @@ Name: Stephanie Retzke
 
 Class ID: 31
 
-Lab ID: 5-1
+Lab ID: 5-2
 
 email: smrhfb@mail.umkc.edu
 
