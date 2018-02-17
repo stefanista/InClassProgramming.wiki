@@ -59,7 +59,7 @@ Next was to create a function to make sure that permission to use the user's loc
 
 If the user didn't have location permissions allowed in their app settings. Then after asking for permission that response needs to be handled. The "onRequestPermissionsResult" function handles that response. If the user has given permission then the "mLocationPermissionGranted" boolean is updated to true. But I noticed an error, the Google API tutorial never mentions all of the variables that need to be created. I used the gitHub code I found to know all the variables I'll be needing to set this up and take care of those first. 
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/onRequestPermissionResult.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/AllVariables.JPG)
 
 Then the "onRequestPermissionsResult" function no longer had an error.
 
@@ -67,13 +67,17 @@ Then the "onRequestPermissionsResult" function no longer had an error.
 
 Now it was time to work on the Google Map itself, but I skipped this part of the tutorial because I wanted to set up the location related functions first. I started with "updateLocationUI". It makes sure that permission has been granted and readies the map for the new location.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/onRequestPermissionResult.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/updateLocationUI.JPG)
 
 The "getDeviceLocation" function uses the "FusedLocationProviderClient" to get the last known location. Then it uses that location to set the latitude and longitude. The google map's camera is set to the location so that not some random location is being displayed on the map but the one where the marker is.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/onRequestPermissionResult.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
 
-Then I created the menu that 
+Then I created the menu that if implemented would allow users to change their location. !!!!!!!!!!!!!!!!!!!!!!
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+
+This needed the "onOptionsItemSelected", "showCurrentPlace", "openPlacesDialog" functions.
 
 `Spinner spinner = (Spinner) findViewById(R.id.spinner);
 
