@@ -49,10 +49,17 @@ But when I did that I noticed errors, this was because the build.gradle had the 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
 
+Now constructing the clients in the OnCreate worked.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
-I created the first spinner for the source language. Then using ArrayAdapter, the string array was adapted to the spinner item layout.
+location permission
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+
+requentResponse
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
 `Spinner spinner = (Spinner) findViewById(R.id.spinner);
 
