@@ -73,28 +73,28 @@ The "getDeviceLocation" function uses the "FusedLocationProviderClient" to get t
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
 
-Then I created the menu that if implemented would allow users to change their location. !!!!!!!!!!!!!!!!!!!!!!
+Then I created the menu that if implemented would allow users to change their location.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/menu.JPG)
 
 This needed the "onOptionsItemSelected", "showCurrentPlace", "openPlacesDialog" functions. The "onOptionsItemSelected" gets the current place when the user clicks to get a place and calls the "showCurrentPlace" function. This function gets 
 the nearby businesses and other locations, for example parks, to be listed as options for the user to choose from. The "openPlacesDialog" is the function that displays this list for the user. Once the user selects a place, this function displays a marker at that location.
 
 Next I needed my "strings.xml" file to be updated for the messages to be displayed. 
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/strings.JPG)
 
 And I needed a "custom_info_contents.xml" to contain the info window.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/infoWindow.JPG)
 
 Now it is time to set up the map. The "onMapReady" function sets up the Google Map, info window, and calls the functions to receive the location.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/onMap.JPG)
 
 And then lastly the instance needs to be saved with the "onSaveInstanceState" function. This function saves the current instance of the application so if the user were to exit the app but not close it, the instance would be saved. Then when the app was opened again, the instance would be recovered.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getDeviceLocation.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/saveInstance.JPG)
 
 ### Resources:
 
