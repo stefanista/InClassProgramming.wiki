@@ -33,31 +33,22 @@ Create an android app that can display a user's current location on a map.
 
 ### Features:
 
-The app has a simple interface, one button directs the user to the camera feature and the other "   " button takes the user to the google maps page that displays their location using a blue circular marker.
+The app has a simple interface, one button directs the user to the camera feature and the other "Display Location" button takes the user to the google maps page that displays their location using a blue circular marker.
 
 ### Steps:
 
-I downloaded source code 5 from the google spreadsheet. When I opened the app I noticed that the GUI didn't load. The app used old methods for creating the interface so the GUI was having difficulty rendering.
+I downloaded source code 5 from the google spreadsheet. When I opened and ran the app, I noticed that the display location feature currently only displays the location marker in Sydney, Australia. This is the default location.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
 
-So I left the design view and went to the text view. Then I added the spinner code for my two spinners. These will display the language options.
-
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/addedSpinnersGUI.png)
-
-Then I ran the code to double check that my spinners were in the correct place. Because I put them in a linear layout and before the editText code. They appear above the editText field in the interface.
+According to the Google API tutorial I needed to create and assign the GeoDataClient variables.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerWorks.png)
 
-Then I went to the spinner documentation on the android studio website. Here I learned that I can create a string array in the string file and then I can use that array as the input for the spinners.
+But when I did that I noticed errors, this was because the build.gradle had the older version 11.0.4 and this version did not contain GeoDataClient. I needed to update it to 11.2.0
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
 
-Then I took that spinner code and pasted it into my translate class file. I needed to fix some stuff because of the red text. I needed to import Spinner and ArrayAdapter, and create the string array.
-
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinner1Code.png)
-
-I went to the strings.xml file and created a string array of all of the languages. I named it language_array and each language was an item. 
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
 
