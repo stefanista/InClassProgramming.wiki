@@ -39,27 +39,27 @@ The app has a simple interface, one button directs the user to the camera featur
 
 I downloaded source code 5 from the google spreadsheet. When I opened and ran the app, I noticed that the display location feature currently only displays the location marker in Sydney, Australia. This is the default location.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/brokenGUI.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/Sydney.JPG)
 
 According to the Google API tutorial I needed to create and assign the GeoDataClient variables.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerWorks.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/GeoDataClientVariables.JPG)
 
 But when I did that I noticed errors, this was because the build.gradle had the older version 11.0.4 and this version did not contain GeoDataClient. I needed to update it to 11.2.0
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerDocumentation.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/versionUpdate.JPG)
 
 Now constructing the clients in the OnCreate worked.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/GeoDataClientOnCreate.JPG)
 
 location permission
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/getLocationPermission.JPG)
 
 requentResponse
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP4/Documentation/spinnerArray.png)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/onRequestPermissionResult.JPG)
 
 `Spinner spinner = (Spinner) findViewById(R.id.spinner);
 
