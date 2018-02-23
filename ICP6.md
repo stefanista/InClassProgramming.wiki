@@ -39,7 +39,7 @@ The app provides the user with the options to login or register. Login and regis
 
 I created a blank project using ionic. Then I generated a Login page and a Register page. Once those were generated, I needed to add them to the app.module.ts file. I imported, declared, and defined them as components.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/Sydney.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/saveInstance.JPG)
 
 I also took this time to set up the firebase credentials.
 
@@ -79,7 +79,11 @@ The interface for the login page is similar to the register page. With input fie
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/saveInstance.JPG)
 
+In the login.ts file the singInUser() function is defined and implemented. It calls the firebase authentication api to check to see if a user exists with that username(email) and password. If there is an error, the user is alerted of the error similarly to how it was done when registering. If the user exists then the navigation controller navigates to the Tabs page.
 
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP5/Documentation/saveInstance.JPG)
+
+The Tabs page is different because it is similar to the tab layout available when creating a new ionic project. 
 
 
 ### Resources:
