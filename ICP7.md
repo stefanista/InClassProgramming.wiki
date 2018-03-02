@@ -6,7 +6,7 @@ Lab ID: 5-2
 
 email: smrhfb@mail.umkc.edu
 
-Code link [here](https://github.com/stefanista/InClassProgramming/tree/master/ICP6/Source)
+Code link [here](https://github.com/stefanista/InClassProgramming/tree/master/ICP7/CS5551_Tutorial7_Plugin)
 
 ## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -25,15 +25,15 @@ Class ID: 48
 Lab ID: 5-2
 
 
-# Ionic Login and Registration Application
+# Ionic Login and Registration Application with Image Storage
 
 ### Objective:
 
-Create an Ionic application where users can register and then login.
+Create an Ionic application where users can save images to the Firebase database after registering and logging into the application.
 
 ### Features:
 
-The app provides the user with the options to login or register. Login and registering uses Firebase authentication to ensure the user is using an email address and password length is a minimum of six characters. Firebase database is used to store user data, their first and last name. The interface is simple and after logging in the user's first and last name is displayed.
+The app provides the user with the options to login or register if they haven't done so. Login and registering uses Firebase authentication to ensure the user is using an email address and password length is a minimum of six characters. The Firebase database is used to store the images. The interface is simple and with clear register and login buttons and a camera button for the images.
 
 ### Steps:
 
