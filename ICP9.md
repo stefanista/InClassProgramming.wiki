@@ -49,7 +49,7 @@ Then I added the editText fields for the phone number and city.
 
 With these changes made the view now look like this
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/SignUpView.JPG
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/SignUpView.JPG)
 
 Now it was time to create the interface for the user to search by phone number. I placed it below the sign up interface. I made the ng-submit the searchData() function. This function will be defined later in the index.js file.
 
