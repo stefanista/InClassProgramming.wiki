@@ -39,29 +39,29 @@ The app provides the user with an interface to enter their information to store 
 
 UPDATE below WITH ACTUAL STEPS
 
-I first downloaded source code 7 from the google spreadsheet. Then I created a Firebase application on Firebase.
+I went about changing the sign up view so that it asked the user for the correct information. First I added the editText field for the user ID.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/newFirebaseApp.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/useridHTML.JPG)
 
-Then I went to the index.html file to replace the Firebase credentials with my own.
+Then I added the editText fields for the phone number and city.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/firebaseHTML.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/phoneCityHTML.JPG)
 
-With that done I enabled email for authentication using the Firebase website console.
+With these changes made the view now look like this
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/emailEnabled.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/SignUpView.JPG
 
-And I changed the database rules to allow authorized users to read from it.
+Now it was time to create the interface for the user to search by phone number. I placed it below the sign up interface. I made the ng-submit the searchData() function. This function will be defined later in the index.js file.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/databaseRulesAdjusted.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/searchHTML.JPG)
 
-Now it was time to run the app. I registered with an email and a password at least 6 characters long.
+When running, the interface looks like this
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/loginInput.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/SearchView.JPG)
 
-The user was registered and I could check this by going to the Firebase console.
+This application uses a Mongo Database so I needed to sign up on mLab. Then I created the database and a collection called users.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/authenticationWorks.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/mLab.JPG)
 
 Then I was taken to the secure page, the html for it can be found in the template secure.html . This is where the user can take and upload pictures to the Firebase database.
 
