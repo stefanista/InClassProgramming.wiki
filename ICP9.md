@@ -37,9 +37,7 @@ The app provides the user with an interface to enter their information to store 
 
 ### Steps:
 
-UPDATE below WITH ACTUAL STEPS
-
-I went about changing the sign up view so that it asked the user for the correct information. First I added the editText field for the user ID.
+I downloaded source code 9 and altered it so that it would meet the objective. I went about changing the sign up view so that it asked the user for the correct information. First I added the editText field for the user ID.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/useridHTML.JPG)
 
@@ -63,6 +61,15 @@ This application uses a Mongo Database so I needed to sign up on mLab. Then I cr
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/mLab.JPG)
 
-Then I was taken to the secure page, the html for it can be found in the template secure.html . This is where the user can take and upload pictures to the Firebase database.
+In the index.js file I changed the insertData function so that it would grab data from the new input fields I had created Then it creates the json object to be entered into the database.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/loginSuccessful.JPG)
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/inputData.JPG)
+
+In the mongo.js file I needed to change the url so that the data would be inserted into my database and not the one from the tutorial.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/mongoURL.JPG)
+
+With that added the rest of the pre-existing code should work. Next was the searching by phone number functionality. I created a searchData function in the index.js file. This function works similarily to the inputData function. It gets the input and places it inside a json object. Then it sends search to the 8081 port that the mongo.js file is monitoring.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/searchDataFunction.JPG)
+
