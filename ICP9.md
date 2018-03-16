@@ -73,3 +73,13 @@ With that added the rest of the pre-existing code should work. Next was the sear
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/searchDataFunction.JPG)
 
+I defined the post when search is sent and it then connects to the database. If it connects then the findUserWithNumber function is called.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/mongoSearch.JPG)
+
+The findUserWithNumber function looks through the user collection for a document with the pnumber matching the one the user input. Then it prints to the console the data from the found document.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/findWithNumberFunction.JPG)
+
+Now to run the application
+
