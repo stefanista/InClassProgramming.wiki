@@ -83,3 +83,24 @@ The findUserWithNumber function looks through the user collection for a document
 
 Now to run the application
 
+Input is entered
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/inputEntered.JPG)
+
+Console says the document was inserted correctly
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/insertionSuccess.JPG)
+
+The document can be seen on the mLab website
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/mLabInsertedDoc.JPG)
+
+Now the phone number from the last example is entered.
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/phoneEntered.JPG)
+
+And in the console the result from the search can be seen
+
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP9/Documentation/searchSuccess.JPG)
+
+
