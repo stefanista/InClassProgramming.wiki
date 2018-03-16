@@ -37,6 +37,8 @@ The app provides the user with an interface to enter their information to store 
 
 ### Steps:
 
+UPDATE below WITH ACTUAL STEPS
+
 I first downloaded source code 7 from the google spreadsheet. Then I created a Firebase application on Firebase.
 
 ![](https://github.com/stefanista/InClassProgramming/blob/master/ICP7/Documentation/newFirebaseApp.JPG)
