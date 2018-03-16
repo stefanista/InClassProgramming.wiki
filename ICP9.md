@@ -6,7 +6,7 @@ Lab ID: 5-2
 
 email: smrhfb@mail.umkc.edu
 
-Code link [here](https://github.com/stefanista/InClassProgramming/tree/master/ICP7/CS5551_Tutorial7_Plugin)
+Code link [here](https://github.com/stefanista/InClassProgramming/tree/master/ICP9/CS5551-Tutorial-IX)
 
 ## ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -25,15 +25,15 @@ Class ID: 48
 Lab ID: 5-2
 
 
-# Ionic Login and Registration Application with Image Storage
+# MongoDB Web Application
 
 ### Objective:
 
-Create an Ionic application where users can save images to the Firebase database after registering and logging into the application.
+Create a web application that saves user information using a Mongo Database and allows users to search for user information using a phone number.
 
 ### Features:
 
-The app provides the user with the options to login or register if they haven't done so. Login and registering uses Firebase authentication to ensure the user is using an email address and password length is a minimum of six characters. The Firebase database is used to store the images. The interface is simple and with clear register and login buttons and a camera button for the images.
+The app provides the user with an interface to enter their information to store in the database. The user has the option to search for a user's information using a phone number. It can be entered and submitted, the user information is displayed in the console.
 
 ### Steps:
 
