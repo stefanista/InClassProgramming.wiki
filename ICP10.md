@@ -59,7 +59,7 @@ Then I created the Heroku app using the command line.
 
 And then successfully linked it to the master branch for the git repo created for it.
 
-![](https://github.com/stefanista/InClassProgramming/blob/master/ICP10/Documentation/successfulMaster.JPG
+![](https://github.com/stefanista/InClassProgramming/blob/master/ICP10/Documentation/successfulMaster.JPG)
 
 And with that done, it had been successfully deployed and I could run it from this [link](https://sleepy-chamber-85451.herokuapp.com/).
 
